@@ -11,3 +11,4 @@
 * [semaine 8](pdfs/colles/colle_8.pdf): applications
 * [semaine 9](pdfs/colles/colle_9.pdf): relations
 * [semaine 10](pdfs/colles/colle_10.pdf): arithmétique
+* [semaine 11](pdfs/colles/colle_11.pdf): structures algébriques usuelles
